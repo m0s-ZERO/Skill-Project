@@ -18,10 +18,19 @@
 
 <h2>案件一覧</h2>
 
-{% for work in works %}
-    <div>
-        <h3>{{ work.name }}</h3>
-        <p>価格：{{ work.price }}円</p>
-        <p>カテゴリー：{{ work.category }}</p>
-    </div>
-{% endfor %}
+<table border="1">
+    <tr>
+        <th>案件名</th>
+        <th>金額</th>
+        <th>カテゴリー</th>
+    </tr>
+
+    {% for work in works %}
+    <tr>
+        <td>{{ work.name }}</td>
+        <td>{{ work.price }}円</td>
+        <td>{{ work.category }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
