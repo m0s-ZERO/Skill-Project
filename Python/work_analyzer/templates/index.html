@@ -1,7 +1,9 @@
 <h1>Work Analysis App</h1>
 
 <h2>案件登録</h2>
-
+{% if error %}
+    <p style="color: red;">{{ error }}</p>
+{% endif %}
 <form method="POST" action="/">
 
     <input type="text" name="name" placeholder="案件名" required>
