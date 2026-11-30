@@ -1,0 +1,28 @@
+<h1>案件編集</h1>
+
+<form method="POST" action="/update/{{ index }}">
+
+    <input
+        type="text"
+        name="name"
+        value="{{ work.name }}"
+        required
+    >
+
+    <input
+        type="number"
+        name="price"
+        value="{{ work.price }}"
+        required
+    >
+
+    <input
+        type="text"
+        name="category"
+        value="{{ work.category }}"
+        required
+    >
+
+    <button type="submit">更新</button>
+
+</form>

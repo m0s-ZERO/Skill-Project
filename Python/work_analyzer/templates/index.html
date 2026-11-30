@@ -23,6 +23,7 @@
         <th>案件名</th>
         <th>金額</th>
         <th>カテゴリー</th>
+        <th>操作</th>
     </tr>
 
     {% for work in works %}
@@ -30,6 +31,9 @@
         <td>{{ work.name }}</td>
         <td>{{ work.price }}円</td>
         <td>{{ work.category }}</td>
+        <td>
+            <a href="/edit/{{ loop.index0 }}">編集</a>
+        </td>
     </tr>
     {% endfor %}
 
