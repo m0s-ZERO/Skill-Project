@@ -86,5 +86,12 @@ def update(index):
 
     return render_template("index.html", works=works)
 
+@app.route("/delete/<int:index>", methods=["POST"])
+def delete(index):
+
+    works.pop(index)
+
+    return render_template("index.html", works=works)
+
 if __name__ == "__main__":
     app.run(debug=True)

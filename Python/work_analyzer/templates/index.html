@@ -2,7 +2,7 @@
 
 <h2>案件登録</h2>
 {% if error %}
-    <p style="color: red;">{{ error }}</p>
+<p style="color: red;">{{ error }}</p>
 {% endif %}
 <form method="POST" action="/">
 
@@ -33,6 +33,10 @@
         <td>{{ work.category }}</td>
         <td>
             <a href="/edit/{{ loop.index0 }}">編集</a>
+
+            <form method="POST" action="/delete/{{ loop.index0 }}">
+                <button type="submit">削除</button>
+            </form>
         </td>
     </tr>
     {% endfor %}
