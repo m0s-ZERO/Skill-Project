@@ -3,5 +3,15 @@
         "name": "test",
         "price": 10000,
         "category": "LP"
+    },
+    {
+        "name": "demo",
+        "price": 50000,
+        "category": "Web Site"
+    },
+    {
+        "name": "project",
+        "price": 35000,
+        "category": "LP"
     }
 ]

@@ -29,12 +29,24 @@ def load_works():
 # JSONファイルに案件データを保存する
 def save_works():
 
-    with open(DATA_FILE, "w", encoding="utf-8") as file:
-        json.dump(works, file, ensure_ascii=False, indent=4)
+    temp_file = DATA_FILE + ".tmp"
+
+    try:
+        with open(temp_file, "w", encoding="utf-8") as file:
+            json.dump(works, file, ensure_ascii=False, indent=4)
+
+        os.replace(temp_file, DATA_FILE)
+
+    except (OSError, TypeError) as e:
+        print(f"保存エラー: {e}")
+
+        if os.path.exists(temp_file):
+            try:
+                os.remove(temp_file)
+            except OSError:
+                pass
 
 works = load_works()
-
-works = []
 
 @app.route("/", methods=["GET", "POST"])
 def home():
