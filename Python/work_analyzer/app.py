@@ -1,6 +1,30 @@
 from flask import Flask, render_template, request
+import json
+import os
 
 app = Flask(__name__)
+
+
+# JSONファイルの場所
+DATA_FILE = os.path.join(os.path.dirname(__file__), "works.json")
+
+
+# JSONファイルから案件データを読み込む
+def load_works():
+
+    if not os.path.exists(DATA_FILE):
+        return []
+
+    with open(DATA_FILE, "r", encoding="utf-8") as file:
+        return json.load(file)
+
+# JSONファイルに案件データを保存する
+def save_works():
+
+    with open(DATA_FILE, "w", encoding="utf-8") as file:
+        json.dump(works, file, ensure_ascii=False, indent=4)
+
+works = load_works()
 
 works = []
 
@@ -38,6 +62,7 @@ def home():
             }
 
             works.append(work)
+            save_works()
 
     return render_template(
         "index.html",
@@ -84,12 +109,16 @@ def update(index):
         "category": category
     }
 
+    save_works()
+
     return render_template("index.html", works=works)
 
 @app.route("/delete/<int:index>", methods=["POST"])
 def delete(index):
 
     works.pop(index)
+
+    save_works()
 
     return render_template("index.html", works=works)
 
