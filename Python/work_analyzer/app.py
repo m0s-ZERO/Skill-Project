@@ -8,15 +8,23 @@ app = Flask(__name__)
 # JSONファイルの場所
 DATA_FILE = os.path.join(os.path.dirname(__file__), "works.json")
 
-
 # JSONファイルから案件データを読み込む
 def load_works():
 
     if not os.path.exists(DATA_FILE):
         return []
 
-    with open(DATA_FILE, "r", encoding="utf-8") as file:
-        return json.load(file)
+    try:
+        with open(DATA_FILE, "r", encoding="utf-8") as file:
+            return json.load(file)
+
+    except FileNotFoundError:
+        print("JSONファイルが見つかりません")
+        return []
+
+    except json.JSONDecodeError:
+        print("JSONファイルの形式が正しくありません")
+        return []
 
 # JSONファイルに案件データを保存する
 def save_works():
