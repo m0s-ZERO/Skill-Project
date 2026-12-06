@@ -54,31 +54,17 @@ def home():
     error = None
 
     if request.method == "POST":
-        name = request.form.get("name", "").strip()
-        price = request.form.get("price", "").strip()
-        category = request.form.get("category", "").strip()
+        name = request.form.get("name", "")
+        price = request.form.get("price", "")
+        category = request.form.get("category", "")
 
-        if not name:
-            error = "案件名を入力してください"
-
-        elif not category:
-            error = "カテゴリーを選択してください"
-
-        else:
-            try:
-                price = int(price)
-
-                if price <= 0:
-                    error = "金額は1以上で入力してください"
-
-            except ValueError:
-                error = "金額は数値で入力してください"
+        error, price = validate_work(name, price, category)
 
         if error is None:
             work = {
-                "name": name,
+                "name": name.strip(),
                 "price": price,
-                "category": category
+                "category": category.strip()
             }
 
             works.append(work)
@@ -104,34 +90,27 @@ def edit(index):
 @app.route("/update/<int:index>", methods=["POST"])
 def update(index):
 
-    name = request.form.get("name", "").strip()
-    price = request.form.get("price", "").strip()
-    category = request.form.get("category", "").strip()
+    name = request.form.get("name", "")
+    price = request.form.get("price", "")
+    category = request.form.get("category", "")
 
-    if not name:
-        return "案件名を入力してください"
+    error, price = validate_work(name, price, category)
 
-    if not category:
-        return "カテゴリーを入力してください"
-
-    try:
-        price = int(price)
-
-        if price <= 0:
-            return "金額は1以上で入力してください"
-
-    except ValueError:
-        return "金額は数値で入力してください"
+    if error:
+        return error
 
     works[index] = {
-        "name": name,
+        "name": name.strip(),
         "price": price,
-        "category": category
+        "category": category.strip()
     }
 
     save_works()
 
-    return render_template("index.html", works=works)
+    return render_template(
+        "index.html",
+        works=works
+    )
 
 @app.route("/delete/<int:index>", methods=["POST"])
 def delete(index):
@@ -141,6 +120,29 @@ def delete(index):
     save_works()
 
     return render_template("index.html", works=works)
+
+def validate_work(name, price, category):
+
+    name = name.strip()
+    price = price.strip()
+    category = category.strip()
+
+    if not name:
+        return "案件名を入力してください", None
+
+    if not category:
+        return "カテゴリーを選択してください", None
+
+    try:
+        price = int(price)
+
+        if price <= 0:
+            return "金額は1以上で入力してください", None
+
+    except ValueError:
+        return "金額は数値で入力してください", None
+
+    return None, price
 
 if __name__ == "__main__":
     app.run(debug=True)

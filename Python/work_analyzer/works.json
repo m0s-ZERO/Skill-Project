@@ -13,5 +13,10 @@
         "name": "project",
         "price": 35000,
         "category": "LP"
+    },
+    {
+        "name": "m0s Hair",
+        "price": 50000,
+        "category": "Web"
     }
 ]
