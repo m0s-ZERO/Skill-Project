@@ -79,6 +79,9 @@ def home():
 @app.route("/edit/<int:index>")
 def edit(index):
 
+    if index < 0 or index >= len(works):
+        return "案件が見つかりません", 404
+
     work = works[index]
 
     return render_template(
@@ -89,6 +92,9 @@ def edit(index):
 
 @app.route("/update/<int:index>", methods=["POST"])
 def update(index):
+
+    if index < 0 or index >= len(works):
+        return "更新する案件が見つかりません", 404
 
     name = request.form.get("name", "")
     price = request.form.get("price", "")
@@ -115,11 +121,17 @@ def update(index):
 @app.route("/delete/<int:index>", methods=["POST"])
 def delete(index):
 
+    if index < 0 or index >= len(works):
+        return "削除する案件が見つかりません", 404
+
     works.pop(index)
 
     save_works()
 
-    return render_template("index.html", works=works)
+    return render_template(
+        "index.html",
+        works=works
+    )
 
 def validate_work(name, price, category):
 
