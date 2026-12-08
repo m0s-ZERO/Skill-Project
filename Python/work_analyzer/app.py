@@ -1,9 +1,8 @@
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, abort
 import json
 import os
 
 app = Flask(__name__)
-
 
 # JSONファイルの場所
 DATA_FILE = os.path.join(os.path.dirname(__file__), "works.json")
@@ -80,7 +79,7 @@ def home():
 def edit(index):
 
     if index < 0 or index >= len(works):
-        return "案件が見つかりません", 404
+        abort(404)
 
     work = works[index]
 
@@ -94,7 +93,7 @@ def edit(index):
 def update(index):
 
     if index < 0 or index >= len(works):
-        return "更新する案件が見つかりません", 404
+        abort(404)
 
     name = request.form.get("name", "")
     price = request.form.get("price", "")
@@ -122,7 +121,7 @@ def update(index):
 def delete(index):
 
     if index < 0 or index >= len(works):
-        return "削除する案件が見つかりません", 404
+        abort(404)
 
     works.pop(index)
 
@@ -132,6 +131,10 @@ def delete(index):
         "index.html",
         works=works
     )
+
+@app.errorhandler(404)
+def not_found(error):
+    return render_template("404.html"), 404
 
 def validate_work(name, price, category):
 
