@@ -134,7 +134,23 @@ def delete(index):
 
 @app.errorhandler(404)
 def not_found(error):
-    return render_template("404.html"), 404
+
+    return render_template(
+        "error.html",
+        error_code=error.code,
+        error_name=error.name,
+        error_description=error.description
+    ), 404
+
+@app.errorhandler(405)
+def method_not_allowed(error):
+
+    return render_template(
+        "error.html",
+        error_code=error.code,
+        error_name=error.name,
+        error_description=error.description
+    ), 405
 
 def validate_work(name, price, category):
 
