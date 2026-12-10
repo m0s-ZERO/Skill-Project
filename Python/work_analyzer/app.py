@@ -152,6 +152,26 @@ def method_not_allowed(error):
         error_description=error.description
     ), 405
 
+@app.errorhandler(500)
+def internal_server_error(error):
+    return render_template(
+        "error.html",
+        error_code=error.code,
+        error_name=error.name,
+        error_description=error.description
+    ), 500
+
+@app.route("/test-error")
+def test_error():
+
+    try:
+        number = 10 / 0
+
+    except ZeroDivisionError:
+        abort(500)
+
+    return str(number)
+
 def validate_work(name, price, category):
 
     name = name.strip()
