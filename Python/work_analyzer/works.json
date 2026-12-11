@@ -18,5 +18,10 @@
         "name": "m0s Hair",
         "price": 50000,
         "category": "Web"
+    },
+    {
+        "name": "test2",
+        "price": 25000,
+        "category": "LP"
     }
 ]

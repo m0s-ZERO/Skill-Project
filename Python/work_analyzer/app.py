@@ -1,8 +1,13 @@
 from flask import Flask, render_template, request, abort
 import json
 import os
+import logging
 
 app = Flask(__name__)
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)s: %(message)s"
+)
 
 # JSONファイルの場所
 DATA_FILE = os.path.join(os.path.dirname(__file__), "works.json")
@@ -69,6 +74,8 @@ def home():
             works.append(work)
             save_works()
 
+            logging.info(f"案件を登録しました: {work['name']}")
+
     return render_template(
         "index.html",
         works=works,
@@ -112,6 +119,8 @@ def update(index):
 
     save_works()
 
+    logging.info(f"案件を更新しました: {works[index]['name']}")
+
     return render_template(
         "index.html",
         works=works
@@ -123,9 +132,11 @@ def delete(index):
     if index < 0 or index >= len(works):
         abort(404)
 
-    works.pop(index)
+    deleted_work = works.pop(index)
 
     save_works()
+
+    logging.info(f"案件を削除しました: {deleted_work['name']}")
 
     return render_template(
         "index.html",
@@ -168,6 +179,7 @@ def test_error():
         number = 10 / 0
 
     except ZeroDivisionError:
+        logging.exception("ゼロ除算エラーが発生しました")
         abort(500)
 
     return str(number)
@@ -195,5 +207,13 @@ def validate_work(name, price, category):
 
     return None, price
 
+logging.info("Work Analysis Appを起動しました")
 if __name__ == "__main__":
+
+    logging.debug("デバッグ情報")
+    logging.info("アプリが起動しました")
+    logging.warning("注意が必要です")
+    logging.error("エラーが発生しました")
+    logging.critical("重大なエラーが発生しました")
+
     app.run(debug=True)
