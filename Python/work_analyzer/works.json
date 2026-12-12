@@ -23,5 +23,20 @@
         "name": "test2",
         "price": 25000,
         "category": "LP"
+    },
+    {
+        "name": "demo2",
+        "price": 5000,
+        "category": "LP"
+    },
+    {
+        "name": "test3",
+        "price": 35000,
+        "category": "Web"
+    },
+    {
+        "name": "demo3",
+        "price": 1000,
+        "category": "LP"
     }
 ]
