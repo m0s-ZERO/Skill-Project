@@ -47,11 +47,11 @@ def load_works():
             return json.load(file)
 
     except FileNotFoundError:
-        print("JSONファイルが見つかりません")
+        logging.warning("JSONファイルが見つかりません")
         return []
 
     except json.JSONDecodeError:
-        print("JSONファイルの形式が正しくありません")
+        logging.warning("JSONファイルの形式が正しくありません")
         return []
 
 # JSONファイルに案件データを保存する
@@ -65,14 +65,14 @@ def save_works():
 
         os.replace(temp_file, DATA_FILE)
 
-    except (OSError, TypeError) as e:
-        print(f"保存エラー: {e}")
+    except (OSError, TypeError):
+        logging.exception("案件データの保存中にエラーが発生しました")
 
         if os.path.exists(temp_file):
             try:
                 os.remove(temp_file)
             except OSError:
-                pass
+                logging.exception("一時ファイルの削除に失敗しました")
 
 works = load_works()
 
@@ -189,6 +189,12 @@ def method_not_allowed(error):
 
 @app.errorhandler(500)
 def internal_server_error(error):
+
+    logging.error(
+        "500 Internal Server Errorが発生しました: %s",
+        error
+    )
+
     return render_template(
         "error.html",
         error_code=error.code,
