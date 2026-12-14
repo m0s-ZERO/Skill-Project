@@ -54,3 +54,194 @@ Traceback (most recent call last):
 ZeroDivisionError: division by zero
 2026-12-13 13:36:49,603 ERROR: 500 Internal Server Errorが発生しました: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
 2026-12-13 13:36:49,710 INFO: 127.0.0.1 - - [13/Dec/2026 13:36:49] "[35m[1mGET /test-error HTTP/1.1[0m" 500 -
+2026-12-14 23:47:58,819 INFO: Work Analysis Appを起動しました
+2026-12-14 23:47:58,830 INFO: アプリが起動しました
+2026-12-14 23:47:58,850 WARNING: 注意が必要です
+2026-12-14 23:47:58,850 ERROR: エラーが発生しました
+2026-12-14 23:47:58,850 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:47:58,881 INFO:  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2026-12-14 23:47:58,883 INFO:  * Restarting with stat
+2026-12-14 23:47:59,282 INFO: Work Analysis Appを起動しました
+2026-12-14 23:47:59,282 INFO: アプリが起動しました
+2026-12-14 23:47:59,282 WARNING: 注意が必要です
+2026-12-14 23:47:59,282 ERROR: エラーが発生しました
+2026-12-14 23:47:59,283 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:47:59,291 WARNING:  * Debugger is active!
+2026-12-14 23:47:59,309 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:48:32,843 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:48:32,890 INFO:  * Restarting with stat
+2026-12-14 23:48:33,215 INFO: Work Analysis Appを起動しました
+2026-12-14 23:48:33,216 INFO: アプリが起動しました
+2026-12-14 23:48:33,216 WARNING: 注意が必要です
+2026-12-14 23:48:33,216 ERROR: エラーが発生しました
+2026-12-14 23:48:33,216 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:48:33,224 WARNING:  * Debugger is active!
+2026-12-14 23:48:33,237 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:52:51,384 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:52:51,433 INFO:  * Restarting with stat
+2026-12-14 23:52:51,890 INFO: Work Analysis Appを起動しました
+2026-12-14 23:52:51,890 INFO: アプリが起動しました
+2026-12-14 23:52:51,890 WARNING: 注意が必要です
+2026-12-14 23:52:51,891 ERROR: エラーが発生しました
+2026-12-14 23:52:51,891 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:52:51,925 WARNING:  * Debugger is active!
+2026-12-14 23:52:51,957 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:52:52,980 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:52:53,015 INFO:  * Restarting with stat
+2026-12-14 23:52:53,378 INFO: Work Analysis Appを起動しました
+2026-12-14 23:52:53,378 INFO: アプリが起動しました
+2026-12-14 23:52:53,378 WARNING: 注意が必要です
+2026-12-14 23:52:53,378 ERROR: エラーが発生しました
+2026-12-14 23:52:53,379 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:52:53,388 WARNING:  * Debugger is active!
+2026-12-14 23:52:53,400 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:54:02,855 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:54:02,897 INFO:  * Restarting with stat
+2026-12-14 23:54:03,330 INFO: Work Analysis Appを起動しました
+2026-12-14 23:54:03,331 INFO: アプリが起動しました
+2026-12-14 23:54:03,331 WARNING: 注意が必要です
+2026-12-14 23:54:03,331 ERROR: エラーが発生しました
+2026-12-14 23:54:03,331 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:54:03,347 WARNING:  * Debugger is active!
+2026-12-14 23:54:03,361 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:54:12,506 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:54:12,575 INFO:  * Restarting with stat
+2026-12-14 23:54:13,016 INFO: Work Analysis Appを起動しました
+2026-12-14 23:54:13,017 INFO: アプリが起動しました
+2026-12-14 23:54:13,017 WARNING: 注意が必要です
+2026-12-14 23:54:13,017 ERROR: エラーが発生しました
+2026-12-14 23:54:13,017 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:54:13,037 WARNING:  * Debugger is active!
+2026-12-14 23:54:13,058 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:55:15,016 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:55:15,198 INFO:  * Restarting with stat
+2026-12-14 23:55:15,850 INFO: Work Analysis Appを起動しました
+2026-12-14 23:55:15,851 INFO: アプリが起動しました
+2026-12-14 23:55:15,851 WARNING: 注意が必要です
+2026-12-14 23:55:15,851 ERROR: エラーが発生しました
+2026-12-14 23:55:15,851 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:55:15,870 WARNING:  * Debugger is active!
+2026-12-14 23:55:15,905 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:55:41,346 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:55:41,388 INFO:  * Restarting with stat
+2026-12-14 23:55:41,708 INFO: Work Analysis Appを起動しました
+2026-12-14 23:55:41,709 INFO: アプリが起動しました
+2026-12-14 23:55:41,709 WARNING: 注意が必要です
+2026-12-14 23:55:41,709 ERROR: エラーが発生しました
+2026-12-14 23:55:41,709 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:55:41,717 WARNING:  * Debugger is active!
+2026-12-14 23:55:41,729 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:55:48,869 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:55:48,924 INFO:  * Restarting with stat
+2026-12-14 23:55:49,472 INFO: Work Analysis Appを起動しました
+2026-12-14 23:55:49,473 INFO: アプリが起動しました
+2026-12-14 23:55:49,473 WARNING: 注意が必要です
+2026-12-14 23:55:49,473 ERROR: エラーが発生しました
+2026-12-14 23:55:49,473 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:55:49,483 WARNING:  * Debugger is active!
+2026-12-14 23:55:49,496 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:03,914 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:03,964 INFO:  * Restarting with stat
+2026-12-14 23:56:04,278 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:04,278 INFO: アプリが起動しました
+2026-12-14 23:56:04,278 WARNING: 注意が必要です
+2026-12-14 23:56:04,278 ERROR: エラーが発生しました
+2026-12-14 23:56:04,278 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:04,288 WARNING:  * Debugger is active!
+2026-12-14 23:56:04,302 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:06,336 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:06,372 INFO:  * Restarting with stat
+2026-12-14 23:56:06,787 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:06,787 INFO: アプリが起動しました
+2026-12-14 23:56:06,787 WARNING: 注意が必要です
+2026-12-14 23:56:06,787 ERROR: エラーが発生しました
+2026-12-14 23:56:06,788 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:06,797 WARNING:  * Debugger is active!
+2026-12-14 23:56:06,808 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:13,916 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:13,974 INFO:  * Restarting with stat
+2026-12-14 23:56:14,417 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:14,417 INFO: アプリが起動しました
+2026-12-14 23:56:14,417 WARNING: 注意が必要です
+2026-12-14 23:56:14,418 ERROR: エラーが発生しました
+2026-12-14 23:56:14,418 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:14,428 WARNING:  * Debugger is active!
+2026-12-14 23:56:14,439 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:15,460 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:15,530 INFO:  * Restarting with stat
+2026-12-14 23:56:15,930 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:15,930 INFO: アプリが起動しました
+2026-12-14 23:56:15,931 WARNING: 注意が必要です
+2026-12-14 23:56:15,931 ERROR: エラーが発生しました
+2026-12-14 23:56:15,931 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:15,940 WARNING:  * Debugger is active!
+2026-12-14 23:56:15,953 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:16,970 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:17,048 INFO:  * Restarting with stat
+2026-12-14 23:56:17,351 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:17,352 INFO: アプリが起動しました
+2026-12-14 23:56:17,352 WARNING: 注意が必要です
+2026-12-14 23:56:17,352 ERROR: エラーが発生しました
+2026-12-14 23:56:17,352 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:17,361 WARNING:  * Debugger is active!
+2026-12-14 23:56:17,373 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:19,411 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:19,466 INFO:  * Restarting with stat
+2026-12-14 23:56:19,956 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:19,956 INFO: アプリが起動しました
+2026-12-14 23:56:19,956 WARNING: 注意が必要です
+2026-12-14 23:56:19,956 ERROR: エラーが発生しました
+2026-12-14 23:56:19,956 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:19,970 WARNING:  * Debugger is active!
+2026-12-14 23:56:19,981 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:56:22,014 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:56:22,057 INFO:  * Restarting with stat
+2026-12-14 23:56:22,365 INFO: Work Analysis Appを起動しました
+2026-12-14 23:56:22,366 INFO: アプリが起動しました
+2026-12-14 23:56:22,366 WARNING: 注意が必要です
+2026-12-14 23:56:22,366 ERROR: エラーが発生しました
+2026-12-14 23:56:22,366 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:56:22,374 WARNING:  * Debugger is active!
+2026-12-14 23:56:22,386 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:57:05,043 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:57:05,115 INFO:  * Restarting with stat
+2026-12-14 23:57:05,924 INFO: Work Analysis Appを起動しました
+2026-12-14 23:57:05,924 INFO: アプリが起動しました
+2026-12-14 23:57:05,925 WARNING: 注意が必要です
+2026-12-14 23:57:05,925 ERROR: エラーが発生しました
+2026-12-14 23:57:05,925 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:57:05,948 WARNING:  * Debugger is active!
+2026-12-14 23:57:06,007 INFO:  * Debugger PIN: 252-052-603
+2026-12-14 23:58:49,580 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-14 23:58:49,616 INFO:  * Restarting with stat
+2026-12-14 23:58:50,143 INFO: Work Analysis Appを起動しました
+2026-12-14 23:58:50,144 INFO: アプリが起動しました
+2026-12-14 23:58:50,144 WARNING: 注意が必要です
+2026-12-14 23:58:50,144 ERROR: エラーが発生しました
+2026-12-14 23:58:50,144 CRITICAL: 重大なエラーが発生しました
+2026-12-14 23:58:50,171 WARNING:  * Debugger is active!
+2026-12-14 23:58:50,193 INFO:  * Debugger PIN: 252-052-603
+2026-12-15 00:06:27,909 INFO:  * Detected change in '/Users/mochizukisyuuta/スキルプロジェクト_20260731/Python/work_analyzer/app.py', reloading
+2026-12-15 00:06:27,953 INFO:  * Restarting with stat
+2026-12-15 00:06:28,369 INFO: Work Analysis Appを起動しました
+2026-12-15 00:06:28,369 INFO: アプリが起動しました
+2026-12-15 00:06:28,369 WARNING: 注意が必要です
+2026-12-15 00:06:28,369 ERROR: エラーが発生しました
+2026-12-15 00:06:28,369 CRITICAL: 重大なエラーが発生しました
+2026-12-15 00:19:50,206 INFO: 実行環境: development
+2026-12-15 00:19:50,213 INFO: Work Analysis Appを起動しました
+2026-12-15 00:19:50,213 INFO: アプリが起動しました
+2026-12-15 00:19:50,214 WARNING: 注意が必要です
+2026-12-15 00:19:50,214 ERROR: エラーが発生しました
+2026-12-15 00:19:50,214 CRITICAL: 重大なエラーが発生しました
+2026-12-15 00:19:50,235 INFO:  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2026-12-15 00:19:50,237 INFO:  * Restarting with stat
+2026-12-15 00:19:50,543 INFO: 実行環境: development
+2026-12-15 00:19:50,548 INFO: Work Analysis Appを起動しました
+2026-12-15 00:19:50,548 INFO: アプリが起動しました
+2026-12-15 00:19:50,548 WARNING: 注意が必要です
+2026-12-15 00:19:50,548 ERROR: エラーが発生しました
+2026-12-15 00:19:50,548 CRITICAL: 重大なエラーが発生しました
+2026-12-15 00:19:50,556 WARNING:  * Debugger is active!
+2026-12-15 00:19:50,569 INFO:  * Debugger PIN: 252-052-603
+2026-12-15 00:20:07,788 INFO: 127.0.0.1 - - [15/Dec/2026 00:20:07] "[37mGET / HTTP/1.1[0m" 200 -

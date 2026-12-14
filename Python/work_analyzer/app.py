@@ -1,11 +1,35 @@
-
 from flask import Flask, render_template, request, abort
 import json
 import os
 import logging
 from logging.handlers import RotatingFileHandler
+from dotenv import load_dotenv
+
+# .envファイルを読み込む
+load_dotenv()
 
 app = Flask(__name__)
+
+# 実行環境を取得
+ENV = os.environ.get("APP_ENV", "production")
+
+# 秘密鍵を取得
+SECRET_KEY = os.environ.get("SECRET_KEY")
+
+if not SECRET_KEY:
+    raise RuntimeError("SECRET_KEYが設定されていません")
+
+# Flaskの設定
+app.config.update(
+    SECRET_KEY=SECRET_KEY,
+    DEBUG=ENV == "development"
+)
+
+# 開発環境と本番環境の設定を切り替える
+app.config["DEBUG"] = ENV == "development"
+
+app.config["JSON_AS_ASCII"] = False
+
 # app.py が保存されているフォルダ
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -32,6 +56,9 @@ logging.basicConfig(
     level=logging.INFO,
     handlers=[file_handler]
 )
+
+# 実行環境をログに記録
+logging.info("実行環境: %s", ENV)
 
 # JSONファイルの場所
 DATA_FILE = os.path.join(BASE_DIR, "works.json")
@@ -239,11 +266,10 @@ def validate_work(name, price, category):
 
 logging.info("Work Analysis Appを起動しました")
 if __name__ == "__main__":
-
     logging.debug("デバッグ情報")
     logging.info("アプリが起動しました")
     logging.warning("注意が必要です")
     logging.error("エラーが発生しました")
     logging.critical("重大なエラーが発生しました")
 
-    app.run(debug=True)
+    app.run(debug=app.config["DEBUG"])
