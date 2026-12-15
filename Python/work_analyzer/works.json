@@ -38,5 +38,10 @@
         "name": "demo3",
         "price": 1000,
         "category": "LP"
+    },
+    {
+        "name": "test4",
+        "price": 48000,
+        "category": "Web"
     }
 ]
