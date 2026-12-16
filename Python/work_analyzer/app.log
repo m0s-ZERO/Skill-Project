@@ -271,3 +271,14 @@ ZeroDivisionError: division by zero
 2026-12-16 02:21:16,939 WARNING:  * Debugger is active!
 2026-12-16 02:21:16,958 INFO:  * Debugger PIN: 252-052-603
 2026-12-16 02:21:46,349 INFO: 127.0.0.1 - - [16/Dec/2026 02:21:46] "[37mGET / HTTP/1.1[0m" 200 -
+2026-12-16 22:24:47,236 INFO: 実行環境: development
+2026-12-16 22:24:47,255 INFO: Work Analysis Appを起動しました
+2026-12-16 22:24:47,255 INFO: アプリが起動しました
+2026-12-16 22:24:47,289 INFO:  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2026-12-16 22:24:47,290 INFO:  * Restarting with stat
+2026-12-16 22:24:47,584 INFO: 実行環境: development
+2026-12-16 22:24:47,590 INFO: Work Analysis Appを起動しました
+2026-12-16 22:24:47,590 INFO: アプリが起動しました
+2026-12-16 22:24:47,600 WARNING:  * Debugger is active!
+2026-12-16 22:24:47,617 INFO:  * Debugger PIN: 252-052-603
+2026-12-16 22:24:58,001 INFO: 127.0.0.1 - - [16/Dec/2026 22:24:58] "[37mGET / HTTP/1.1[0m" 200 -
