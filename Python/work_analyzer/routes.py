@@ -134,3 +134,8 @@ def test_error():
         abort(500)
 
     return str(number)
+
+# BlueprintをFlaskアプリに登録する
+def register_blueprints(app):
+
+    app.register_blueprint(main)

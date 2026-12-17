@@ -14,9 +14,28 @@ if not SECRET_KEY:
     raise RuntimeError("SECRET_KEYが設定されていません")
 
 
-# Flaskの設定を管理するクラス
+# 共通設定
 class Config:
 
     SECRET_KEY = SECRET_KEY
 
-    DEBUG = ENV == "development"
+
+# 開発環境用の設定
+class DevelopmentConfig(Config):
+
+    DEBUG = True
+
+
+# 本番環境用の設定
+class ProductionConfig(Config):
+
+    DEBUG = False
+
+
+# 環境に応じて設定クラスを取得
+def get_config():
+
+    if ENV == "development":
+        return DevelopmentConfig
+
+    return ProductionConfig
