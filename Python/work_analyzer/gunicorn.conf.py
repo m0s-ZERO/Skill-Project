@@ -15,3 +15,12 @@ accesslog = "-"
 
 # エラーログ
 errorlog = "-"
+
+# リクエスト処理のタイムアウト（秒）
+timeout = 30
+
+# Workerの再起動間隔
+max_requests = 1000
+
+# Worker再起動時のばらつき
+max_requests_jitter = 50
